@@ -1,0 +1,14 @@
+{
+  "name": "portfolio-vite-less",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "less": "^4.2.0"
+  }
+}
